@@ -94,9 +94,9 @@ I focus on dependable full-stack products, applied AI/ML, developer tools, and r
 
 ### Recently active
 <!-- RECENT:START -->
+- [**devlify-vectordb**](https://github.com/devlify-software/devlify-vectordb) `Go`: High-performance vector database for AI applications
 - [**sentiment-analysis-for-hausa-yoruba-and-igbo-using-a-fine-tuned-bert-model**](https://github.com/devlify-software/sentiment-analysis-for-hausa-yoruba-and-igbo-using-a-fine-tuned-bert-model) `Python`: Multilingual sentiment analysis for Hausa, Yoruba, and Igbo using fine-tuned BERT.
 - [**event-ticketing-system-with-qr-based-duplicate-prevention**](https://github.com/devlify-software/event-ticketing-system-with-qr-based-duplicate-prevention) `Python`: Event ticketing platform with single-use QR validation to block duplicate gate scans.
-- [**devlify-vectordb**](https://github.com/devlify-software/devlify-vectordb) `Go`: High-performance vector database for AI applications
 - [**naira-exchange-rate-forecasting-using-long-short-term-memory-networks**](https://github.com/devlify-software/naira-exchange-rate-forecasting-using-long-short-term-memory-networks) `Python`: Time-series NGN exchange-rate forecasting pipeline built with LSTM networks in Python.
 - [**foodwagon**](https://github.com/devlify-software/foodwagon) `CSS`: Food delivery platform
 <!-- RECENT:END -->
