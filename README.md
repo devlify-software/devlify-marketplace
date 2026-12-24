@@ -94,8 +94,8 @@ I focus on dependable full-stack products, applied AI/ML, developer tools, and r
 
 ### Recently active
 <!-- RECENT:START -->
-- [**tuberculosis-detection-from-chest-x-rays-using-densenet-and-resnet**](https://github.com/devlify-software/tuberculosis-detection-from-chest-x-rays-using-densenet-and-resnet) `Python`: Chest X-ray tuberculosis screening benchmark comparing DenseNet and ResNet models.
 - [**devlify-vectordb**](https://github.com/devlify-software/devlify-vectordb) `Go`: High-performance vector database for AI applications
+- [**tuberculosis-detection-from-chest-x-rays-using-densenet-and-resnet**](https://github.com/devlify-software/tuberculosis-detection-from-chest-x-rays-using-densenet-and-resnet) `Python`: Chest X-ray tuberculosis screening benchmark comparing DenseNet and ResNet models.
 - [**sentiment-analysis-for-hausa-yoruba-and-igbo-using-a-fine-tuned-bert-model**](https://github.com/devlify-software/sentiment-analysis-for-hausa-yoruba-and-igbo-using-a-fine-tuned-bert-model) `Python`: Multilingual sentiment analysis for Hausa, Yoruba, and Igbo using fine-tuned BERT.
 - [**event-ticketing-system-with-qr-based-duplicate-prevention**](https://github.com/devlify-software/event-ticketing-system-with-qr-based-duplicate-prevention) `Python`: Event ticketing platform with single-use QR validation to block duplicate gate scans.
 - [**naira-exchange-rate-forecasting-using-long-short-term-memory-networks**](https://github.com/devlify-software/naira-exchange-rate-forecasting-using-long-short-term-memory-networks) `Python`: Time-series NGN exchange-rate forecasting pipeline built with LSTM networks in Python.
