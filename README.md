@@ -25,11 +25,11 @@ I’m **Sadiq Abdullahi**, a software developer and founder of **[Devlify](https
 ## Selected Work
 
 <div align="center">
-  <a href="https://devsadeeq-portfolio.vercel.app/projects"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-atp-light.svg"><img src="./assets/project-atp.svg" width="49%" alt="African Transcript Platform: pan-African transcript SaaS"></picture></a>
+  <a href="https://sadiq.devlify.com.ng/projects"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-atp-light.svg"><img src="./assets/project-atp.svg" width="49%" alt="African Transcript Platform: pan-African transcript SaaS"></picture></a>
   <a href="https://github.com/devlify-software/production-system"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-production-system-light.svg"><img src="./assets/project-production-system.svg" width="49%" alt="Production System: factory operations and reporting"></picture></a>
   <a href="https://github.com/devlify-software/remotebridge"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-remotebridge-light.svg"><img src="./assets/project-remotebridge.svg" width="49%" alt="RemoteBridge: remote desktop and device fleet software"></picture></a>
   <a href="https://github.com/devlify-software/MurabahaPOS"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-murabaha-pos-light.svg"><img src="./assets/project-murabaha-pos.svg" width="49%" alt="MurabahaPOS: fuel point-of-sale system"></picture></a>
-  <a href="https://devsadeeq-portfolio.vercel.app/projects"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-nexus-ide-light.png"><img src="./assets/project-nexus-ide-dark.png" width="32%" alt="Nexus IDE: AI-native developer environment"></picture></a>
+  <a href="https://sadiq.devlify.com.ng/projects"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-nexus-ide-light.png"><img src="./assets/project-nexus-ide-dark.png" width="32%" alt="Nexus IDE: AI-native developer environment"></picture></a>
   <a href="https://github.com/devlify-software/NaijaBiz"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-naijabiz-light.png"><img src="./assets/project-naijabiz-dark.png" width="32%" alt="NaijaBiz: business management SaaS"></picture></a>
   <a href="https://github.com/devlify-software/Amanah-Land-and-Properties"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-amanah-land-light.png"><img src="./assets/project-amanah-land-dark.png" width="32%" alt="Amanah Land and Properties: real-estate marketplace"></picture></a>
   <a href="https://github.com/devlify-software/devlify-tensor"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-tensor-light.svg"><img src="./assets/project-tensor.svg" width="32%" alt="Devlify Tensor: GPU kernel and matrix-compute framework"></picture></a>
@@ -37,7 +37,7 @@ I’m **Sadiq Abdullahi**, a software developer and founder of **[Devlify](https
   <a href="https://github.com/devlify-software/devlify-skills"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-skills-light.svg"><img src="./assets/project-skills.svg" width="32%" alt="Devlify Skills: AI agent skills and plugins"></picture></a>
 </div>
 
-<p align="center"><a href="https://devsadeeq-portfolio.vercel.app/projects"><strong>Explore all projects →</strong></a></p>
+<p align="center"><a href="https://sadiq.devlify.com.ng/projects"><strong>Explore all projects →</strong></a></p>
 
 ## Technology
 
