@@ -1,118 +1,53 @@
 <div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.svg">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Sadiq Abdullahi, Software Developer and full-stack engineer" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Sadiq Abdullahi, Software Developer and founder of Devlify">
 </picture>
-<br />
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=E6CF9D&center=true&vCenter=true&width=760&lines=Software+Developer;Full-Stack+Engineer;Applied+AI%2FML;Founder+%40+Devlify" alt="Animated roles: Software Developer, Full-Stack Engineer, Applied AI and ML, Founder at Devlify" />
-</a>
-<br /><br />
-<a href="https://github.com/devlify-software"><img src="https://img.shields.io/badge/GitHub-devlify--software-0b1220?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1220" alt="GitHub" /></a>
-<a href="https://devlify.com.ng"><img src="https://img.shields.io/badge/DEVLIFY-Visit%20website-0b1220?style=for-the-badge&logo=googlechrome&logoColor=67e8f9&labelColor=0b1220" alt="Devlify website" /></a>
-<a href="https://www.linkedin.com/in/sadiq-abdullahi-970840349"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1220?style=for-the-badge&logo=linkedin&logoColor=60a5fa&labelColor=0b1220" alt="LinkedIn" /></a>
-<a href="mailto:devsadeeqlabs@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0b1220?style=for-the-badge&logo=gmail&logoColor=f87171&labelColor=0b1220" alt="Email" /></a>
-<br /><br />
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg"><img src="./assets/metrics.svg" width="100%" alt="Software development focus: full-stack products, applied AI and machine learning, developer tools, Gusau Nigeria" /></picture>
-<br /><br />
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg"><img src="./assets/terminal.svg" width="100%" alt="Animated terminal: developer profile, mission and focus areas" /></picture>
-<br />
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture>
+
+# Software Developer & Founder
+
+[Website](https://devlify.com.ng) ·
+[LinkedIn](https://www.linkedin.com/in/sadiq-abdullahi-970840349) ·
+[Email](mailto:sadiq@devlify.com.ng) ·
+[ORCID](https://orcid.org/0009-0001-8535-0768)
+
 </div>
 
-## About
-I’m **Sadiq Abdullahi**, a Software Developer and founder of **[Devlify Marketplace](https://devlify.com.ng)**. I build web and mobile applications, business platforms, practical AI/ML features, and developer tools—turning real-world problems into dependable digital products.
+I’m **Sadiq Abdullahi**, a full-stack software developer and founder of **[Devlify](https://devlify.com.ng)**. I build web and mobile products, business platforms, applied AI/ML features, and developer tools with a focus on useful, maintainable systems.
 
-My work spans full-stack product development, APIs, databases, automation, and deployment. I care about software that is useful, maintainable, and thoughtfully delivered.
+## Selected Work
 
-## Engineering Focus
-I focus on dependable full-stack products, applied AI/ML, developer tools, and reliable delivery.
+- **[African Transcript Platform](https://github.com/devlify-software)** — Pan-African transcript SaaS built as an NX monorepo.
+- **[Production System](https://github.com/devlify-software/production-system)** — Factory operations and reporting platform.
+- **[RemoteBridge](https://github.com/devlify-software/remotebridge)** — Cross-platform remote desktop and device fleet software.
+- **[MurabahaPOS](https://github.com/devlify-software/MurabahaPOS)** — Fuel point-of-sale system with Django REST and Android.
+- **[Nexus IDE](https://devsadeeq-portfolio.vercel.app/projects)** — AI-native tools for coding, UI building, cloud compilation, and testing.
+- **[Devlify Tensor](https://github.com/devlify-software/devlify-tensor)** — GPU kernel and matrix-compute framework in C++.
+- **[Devlify Decompiler](https://github.com/devlify-software/devlify-decompiler)** — Java binary reverse-engineering suite.
 
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/engineering-focus-light.svg"><img src="./assets/engineering-focus.svg" width="100%" alt="Engineering focus: full-stack systems, applied AI and ML, developer tools, reliable delivery" /></picture>
-</div>
-<div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture></div>
+[View more projects](https://devsadeeq-portfolio.vercel.app/projects)
 
-## Selected Projects
-### Production systems
-<div align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-atp-light.svg"><img src="./assets/project-atp.svg" width="49%" alt="African Transcript Platform: pan-African NX monorepo SaaS" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-production-system-light.svg"><img src="./assets/project-production-system.svg" width="49%" alt="Production System: factory operations system for production output, targets, downtime, alerts, audits, and reports" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-remotebridge-light.svg"><img src="./assets/project-remotebridge.svg" width="49%" alt="RemoteBridge: self-hostable cross-platform remote desktop and device fleet software" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-murabaha-pos-light.svg"><img src="./assets/project-murabaha-pos.svg" width="49%" alt="MurabahaPOS: fuel POS with Django REST and Android" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-fugusau-light.svg"><img src="./assets/project-fugusau.svg" width="49%" alt="FUGUSAU Portal: student portal" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-caliphate-light.svg"><img src="./assets/project-caliphate.svg" width="49%" alt="Caliphate Schools Portal: school management portal" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-gomnati-light.svg"><img src="./assets/project-gomnati.svg" width="49%" alt="Gomnati Motors: multilingual dealership platform" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-nexuswhitelist-light.svg"><img src="./assets/project-nexuswhitelist.svg" width="49%" alt="NexusWhitelist: Merkle-proof NFT whitelist checker" /></picture>
-</div>
+## Stack
 
-### Developer tools & product platforms
-<div align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-nexus-ide-light.png"><img src="./assets/project-nexus-ide-dark.png" width="32%" alt="Nexus IDE: AI-native IDE for build-error repair, AI-assisted code completion, visual UI building, cloud compilation, and automated test generation" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-naijabiz-light.png"><img src="./assets/project-naijabiz-dark.png" width="32%" alt="NaijaBiz: multi-tenant business-management SaaS for Nigerian SMEs with sales, inventory, customers, debts, expenses, staff roles, reporting, and Paystack subscription billing" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-amanah-land-light.png"><img src="./assets/project-amanah-land-dark.png" width="32%" alt="Amanah Land & Properties: Zamfara real-estate marketplace with property discovery, owner listings, and staff review and approval workflows" /></picture>
-</div>
-<p align="center">Explore more work in <a href="https://devsadeeq-portfolio.vercel.app/projects">the project portfolio</a>.</p>
+- **Languages:** TypeScript, JavaScript, Python, Java, C++, SQL
+- **Web:** React, Next.js, NestJS, Django, FastAPI
+- **Data:** PostgreSQL, MongoDB, Redis, Neon
+- **Cloud & DevOps:** Docker, GitHub Actions, Vercel, Render
 
-### Devlify open source
-<div align="center">
-<a href="https://github.com/devlify-software/devlify-tensor"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-tensor-light.svg"><img src="./assets/project-tensor.svg" width="49%" alt="Devlify Tensor: GPU kernel and matrix-compute framework in C++" /></picture></a>
-<a href="https://github.com/devlify-software/devlify-decompiler"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-decompiler-light.svg"><img src="./assets/project-decompiler.svg" width="49%" alt="Devlify Decompiler: Java binary reverse-engineering suite" /></picture></a>
-<a href="https://github.com/devlify-software/devlify-skills"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-skills-light.svg"><img src="./assets/project-skills.svg" width="49%" alt="Devlify Skills: AI-agent skills and plugin library in Python" /></picture></a>
-<a href="https://devsadeeq-portfolio.vercel.app/projects"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-more-light.svg"><img src="./assets/project-more.svg" width="49%" alt="More case studies in the portfolio" /></picture></a>
-</div>
+## Engineering
 
-<div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture></div>
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg"><img src="./assets/pipeline.svg" width="100%" alt="Software delivery flow: GitHub, Vercel frontends, Render APIs and Neon PostgreSQL" /></picture>
-</div>
-<div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture></div>
+- Build complete products from interface to API, database, deployment, and operations.
+- Keep code and documentation clear and maintainable.
+- Evaluate AI/ML work with realistic data and explicit limitations.
+- Test important paths and verify changes before release.
 
-## Technology Stack
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg"><img src="./assets/tech-stack.svg" width="100%" alt="Languages, frameworks, databases, and tools including TypeScript, JavaScript, Python, Django, FastAPI, NestJS, React, Next.js, PostgreSQL, Docker, Render, and Vercel" /></picture>
-</div>
-<div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture></div>
-
-## Engineering Principles
-- **Build for real use:** connect interfaces, APIs, data, and operational needs into complete products.
-- **Keep systems understandable:** favor clear structure, maintainable code, and practical documentation.
-- **Use ML responsibly:** make model scope and limitations clear, and keep evaluation grounded in data.
-- **Deliver with care:** test important paths and verify changes before release.
-
-## GitHub Activity
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake.svg" />
-  <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake-dark.svg" width="100%" />
-</picture>
-<br /><br />
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img src="./assets/stats.svg" width="49%" alt="GitHub activity statistics" /></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg"><img src="./assets/langs.svg" width="49%" alt="Top languages" /></picture>
-</div>
-
-### Recently active
-<!-- RECENT:START -->
-- [**devlify-vectordb**](https://github.com/devlify-software/devlify-vectordb) `Go`: High-performance vector database for AI applications
-- [**NexusAI**](https://github.com/devlify-software/NexusAI) `C++`
-- [**tuberculosis-detection-from-chest-x-rays-using-densenet-and-resnet**](https://github.com/devlify-software/tuberculosis-detection-from-chest-x-rays-using-densenet-and-resnet) `Python`: Chest X-ray tuberculosis screening benchmark comparing DenseNet and ResNet models.
-- [**sentiment-analysis-for-hausa-yoruba-and-igbo-using-a-fine-tuned-bert-model**](https://github.com/devlify-software/sentiment-analysis-for-hausa-yoruba-and-igbo-using-a-fine-tuned-bert-model) `Python`: Multilingual sentiment analysis for Hausa, Yoruba, and Igbo using fine-tuned BERT.
-- [**event-ticketing-system-with-qr-based-duplicate-prevention**](https://github.com/devlify-software/event-ticketing-system-with-qr-based-duplicate-prevention) `Python`: Event ticketing platform with single-use QR validation to block duplicate gate scans.
-<!-- RECENT:END -->
-<div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture></div>
+## Activity
 
 <div align="center">
-  <a href="https://devlify.com.ng"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/contact-light.svg"><img src="./assets/contact.svg" width="100%" alt="Need a software product built? Contact Devlify." /></picture></a>
-</div>
-
-## Connect
-- **Website:** [devlify.com.ng](https://devlify.com.ng)
-- **LinkedIn:** [Sadiq Abdullahi](https://www.linkedin.com/in/sadiq-abdullahi-970840349)
-- **Email:** [sadiq@devlify.com.ng](mailto:sadiq@devlify.com.ng)
-- **ORCID:** [0009-0001-8535-0768](https://orcid.org/0009-0001-8535-0768)
-
-<br />
-<div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg"><img src="./assets/footer.svg" width="100%" alt="Building useful software. Shipping thoughtfully. Improving with every release." /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake.svg">
+    <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake-dark.svg" width="100%">
+  </picture>
 </div>
