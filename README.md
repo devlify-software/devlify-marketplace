@@ -6,7 +6,7 @@
 </picture>
 
 <a href="https://devlify.com.ng"><img src="https://img.shields.io/badge/DEVLIFY-Visit%20website-0b1220?style=for-the-badge&logo=googlechrome&logoColor=67e8f9" alt="Visit Devlify"></a>
-<a href="https://www.linkedin.com/in/sadiq-abdullahi-970840349"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1220?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="Connect on LinkedIn"></a>
+<a href="https://www.linkedin.com/in/%E3%82%89%CE%BB%C3%B0%C9%AA%D2%A9-%CE%BB%CF%A7%C3%B0%D1%86%C5%82%C5%82%CE%BB%D0%BD%C9%AA-4377b1457"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1220?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="Connect on LinkedIn"></a>
 <a href="mailto:sadiq@devlify.com.ng"><img src="https://img.shields.io/badge/Email-Contact-0b1220?style=for-the-badge&logo=gmail&logoColor=f87171" alt="Email Sadiq"></a>
 
 </div>
@@ -66,7 +66,7 @@ I’m **Sadiq Abdullahi**, a software developer and founder of **[Devlify](https
 
 <p align="center">
   <a href="https://devlify.com.ng">Website</a> ·
-  <a href="https://www.linkedin.com/in/sadiq-abdullahi-970840349">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/%E3%82%89%CE%BB%C3%B0%C9%AA%D2%A9-%CE%BB%CF%A7%C3%B0%D1%86%C5%82%C5%82%CE%BB%D0%BD%C9%AA-4377b1457">LinkedIn</a> ·
   <a href="mailto:sadiq@devlify.com.ng">Email</a> ·
   <a href="https://orcid.org/0009-0001-8535-0768">ORCID</a>
 </p>
