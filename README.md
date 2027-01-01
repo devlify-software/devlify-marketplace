@@ -13,7 +13,7 @@
 
 ## About
 
-I’m **Sadiq Abdullahi**, a software developer and founder of **[Devlify](https://devlify.com.ng)**. I build full-stack products, business platforms, applied AI/ML features, and developer tools—from idea through deployment.
+I’m **Sadiq Abdullahi**, a full-stack software developer and founder of **[Devlify](https://devlify.com.ng)**. I design and ship web and mobile products, business systems, and practical AI tools—from concept to production.
 
 <div align="center">
   <picture>
