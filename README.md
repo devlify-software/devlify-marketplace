@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=E6CF9D&center=true&vCenter=true&width=760&lines=Software+Developer;Full-Stack+Engineer;Applied+AI%2FML;Founder+%40+Devlify" alt="Animated roles: Software Developer, Full-Stack Engineer, Applied AI and ML, Founder at Devlify" />
 </a>
 <br /><br />
-<a href="https://github.com/devlify-marketplace"><img src="https://img.shields.io/badge/GitHub-devlify--marketplace-0b1220?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1220" alt="GitHub" /></a>
+<a href="https://github.com/devlify-software"><img src="https://img.shields.io/badge/GitHub-devlify--software-0b1220?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1220" alt="GitHub" /></a>
 <a href="https://devlify.com.ng"><img src="https://img.shields.io/badge/DEVLIFY-Visit%20website-0b1220?style=for-the-badge&logo=googlechrome&logoColor=67e8f9&labelColor=0b1220" alt="Devlify website" /></a>
 <a href="https://www.linkedin.com/in/sadiq-abdullahi-970840349"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b1220?style=for-the-badge&logo=linkedin&logoColor=60a5fa&labelColor=0b1220" alt="LinkedIn" /></a>
 <a href="mailto:devsadeeqlabs@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0b1220?style=for-the-badge&logo=gmail&logoColor=f87171&labelColor=0b1220" alt="Email" /></a>
@@ -56,9 +56,9 @@ I focus on dependable full-stack products, applied AI/ML, developer tools, and r
 
 ### Devlify open source
 <div align="center">
-<a href="https://github.com/devlify-marketplace/devlify-tensor"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-tensor-light.svg"><img src="./assets/project-tensor.svg" width="49%" alt="Devlify Tensor: GPU kernel and matrix-compute framework in C++" /></picture></a>
-<a href="https://github.com/devlify-marketplace/devlify-decompiler"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-decompiler-light.svg"><img src="./assets/project-decompiler.svg" width="49%" alt="Devlify Decompiler: Java binary reverse-engineering suite" /></picture></a>
-<a href="https://github.com/devlify-marketplace/devlify-skills"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-skills-light.svg"><img src="./assets/project-skills.svg" width="49%" alt="Devlify Skills: AI-agent skills and plugin library in Python" /></picture></a>
+<a href="https://github.com/devlify-software/devlify-tensor"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-tensor-light.svg"><img src="./assets/project-tensor.svg" width="49%" alt="Devlify Tensor: GPU kernel and matrix-compute framework in C++" /></picture></a>
+<a href="https://github.com/devlify-software/devlify-decompiler"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-decompiler-light.svg"><img src="./assets/project-decompiler.svg" width="49%" alt="Devlify Decompiler: Java binary reverse-engineering suite" /></picture></a>
+<a href="https://github.com/devlify-software/devlify-skills"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-skills-light.svg"><img src="./assets/project-skills.svg" width="49%" alt="Devlify Skills: AI-agent skills and plugin library in Python" /></picture></a>
 <a href="https://devsadeeq-portfolio.vercel.app/projects"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/project-more-light.svg"><img src="./assets/project-more.svg" width="49%" alt="More case studies in the portfolio" /></picture></a>
 </div>
 
@@ -83,9 +83,9 @@ I focus on dependable full-stack products, applied AI/ML, developer tools, and r
 ## GitHub Activity
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devlify-marketplace/devlify-marketplace/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devlify-marketplace/devlify-marketplace/output/github-snake.svg" />
-  <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/devlify-marketplace/devlify-marketplace/output/github-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake.svg" />
+  <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/devlify-software/devlify-software/output/github-snake-dark.svg" width="100%" />
 </picture>
 <br /><br />
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"><img src="./assets/stats.svg" width="49%" alt="GitHub activity statistics" /></picture>
