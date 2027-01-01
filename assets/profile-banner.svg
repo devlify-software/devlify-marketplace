@@ -175,7 +175,7 @@
       <rect x="262" y="306" width="124" height="38" rx="19" fill="#120f2c" stroke="#3a2a7a"/><text x="324" y="330" fill="#ddd6fe">Full-stack</text>
       <rect x="398" y="306" width="176" height="38" rx="19" fill="#17130b" stroke="#4a3f25"/><text x="486" y="330" fill="#e6cf9d">Product builder</text>
     </g>
-    <text x="72" y="378" font-family="'JetBrains Mono','SF Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b">@devlify-marketplace</text>
+    <text x="72" y="378" font-family="'JetBrains Mono','SF Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b">@devlify-software</text>
     <text x="1130" y="378" text-anchor="end" font-family="'JetBrains Mono','SF Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#64748b">12.16°N  6.66°E</text>
   </g>
   <rect x="1" y="1" width="1198" height="398" rx="29" fill="none" stroke="url(#frame)" stroke-width="1.5"/>
